@@ -83,7 +83,7 @@ Earlier experiments from this test, kept as negative results: picking topics by 
 - NumPy + SQLite (topic-block index); ChromaDB optional
 - Jupyter Notebook
 
-## 📁 Files
+##  Files
 - `AI_Memory_Blocks.ipynb` - Gemini assistant with long-term memory
 - `semantic_memory.py` - the memory store the notebook uses
 - `test_semantic_memory.py` - tests for the memory store
