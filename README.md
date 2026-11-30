@@ -97,7 +97,7 @@ Earlier experiments from this test, kept as negative results: picking topics by 
 3. Run all cells and start chatting! The first cell installs the packages, and the first run downloads four models: BGE-small embeddings (about 130 MB), the reranker (about 90 MB), the contradiction model (about 300 MB) and, for classic search only, MiniLM (about 90 MB).
 4. Save lasting facts with `assistant.remember("...")` and chat with `assistant.chat("...")`. Memories are kept in the `memory/` folder between sessions.
 
-## 🧠 Semantic Memory Store (`semantic_memory.py`)
+##  Semantic Memory Store (`semantic_memory.py`)
 A standalone memory module that replaces the notebook's keyword search with embeddings.
 
 - **Hybrid search:** BGE-small embeddings + BM25 keyword index + cross-encoder reranker (see "How search works" above). `reranker=None` switches to classic search.
@@ -122,8 +122,8 @@ Every store test runs on three backends: an in-memory stand-in, the topic-block 
 
 The search cutoffs come from the small hand-written test. The duplicate threshold (0.96) was set from measured BGE scores: rewordings like "I really love my Rolex" score 0.97–1.0, while "I am not allergic to peanuts" scores 0.923 against "I am allergic to peanuts", so it isn't treated as a duplicate.
 
-## 📫 Connect With Me
+##  Connect With Me
 - LinkedIn: [https://www.linkedin.com/in/shashank-yadav-142a42336]
 
-## 📄 License
+## License
 MIT
