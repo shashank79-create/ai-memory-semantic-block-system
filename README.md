@@ -14,7 +14,7 @@ This README reports what the measurements show, including where the original ide
 
 This replaced the original design (MiniLM embeddings with topic blocks and similarity cutoffs), after the public benchmark below showed it was weaker than plain keyword search. The original is still available as "classic" search (`reranker=None`).
 
-## 📊 Benchmark: LoCoMo
+##  Benchmark: LoCoMo
 [LoCoMo](https://github.com/snap-research/locomo) (Maharana et al., ACL 2024) is a public benchmark for long-term conversational memory: 10 long conversations (5,882 dialogue turns over many sessions) and 1,986 questions, each listing the turns that answer it. Every turn is stored as a memory and each question is used as a search; a method scores when it returns the answering turns. 1,535 questions are scored: category 5 (adversarial, 446 questions) is left out, as in the Mem0 paper's LoCoMo evaluation, and 5 questions have no usable evidence.
 
 Results (`python eval/locomo_benchmark.py`; 95% bootstrap confidence intervals in brackets):
