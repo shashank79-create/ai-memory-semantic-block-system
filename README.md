@@ -91,7 +91,7 @@ Earlier experiments from this test, kept as negative results: picking topics by 
 - `eval/locomo_benchmark.py` - LoCoMo benchmark (downloads the dataset to `eval/data/`); results in `eval/results/`
 - `eval/retrieval_eval.py`, `eval/dataset.json`, `eval/test_set.json` - small hand-written test
 
-## 🎯 How to Use
+##  How to Use
 1. Get a free Gemini API key from [aistudio.google.com](https://aistudio.google.com)
 2. Open the notebook in Jupyter (from this folder, so it can import `semantic_memory.py`)
 3. Run all cells and start chatting! The first cell installs the packages, and the first run downloads four models: BGE-small embeddings (about 130 MB), the reranker (about 90 MB), the contradiction model (about 300 MB) and, for classic search only, MiniLM (about 90 MB).
