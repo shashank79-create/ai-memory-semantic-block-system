@@ -4,7 +4,7 @@ A long-term memory module for chat assistants, plus a Gemini notebook that uses 
 
 This README reports what the measurements show, including where the original ideas did **not** work.
 
-## 🔎 How search works
+##  How search works
 1. **Candidates:** the 50 memories closest in meaning (BGE-small embeddings) and the 50 best keyword matches (BM25) are merged with reciprocal rank fusion.
 2. **Topic block:** memories filed under the question's topic (watches, food, travel, technology; picked by keywords) are added too.
 3. **Reranker:** a cross-encoder (`ms-marco-MiniLM-L-6-v2`) reads the question with each candidate and scores how relevant it is.
