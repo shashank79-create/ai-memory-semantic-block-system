@@ -42,7 +42,7 @@ What this shows:
 - These are **retrieval** scores. Published LoCoMo results such as Mem0's measure whether an LLM's final *answer* is correct (judged by another LLM), so they are not directly comparable. Answer accuracy with Gemini has not been measured.
 - Confidence intervals resample questions; questions from the same conversation are related, so the true uncertainty is somewhat larger.
 
-## 🧪 Small hand-written test
+##  Small hand-written test
 LoCoMo only checks whether answering turns are found. It doesn't check whether search returns *nothing* for questions unrelated to the user, or how much irrelevant material comes back. Two small hand-written sets in `eval/` measure that (36 and 29 memories, 47 and 38 questions, including unrelated ones like "Who wrote Hamlet?"). The gate's settings were chosen on the first set (`python eval/retrieval_eval.py --sweep-hybrid`); results on the second (held-out) set:
 
 | Method | Recall | Precision | Rejects unrelated | Overall |
