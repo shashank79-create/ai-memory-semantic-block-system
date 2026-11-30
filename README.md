@@ -76,7 +76,7 @@ Earlier experiments from this test, kept as negative results: picking topics by 
 - Plain numpy over all vectors is faster still; the index adds ranking, filtering and result building.
 - At these sizes, search time doesn't matter: embedding the question takes ~15 ms and an LLM reply takes seconds.
 
-## 🛠️ Built With
+##  Built With
 - Python
 - Google Gemini AI
 - SentenceTransformers (BGE-small embeddings, ms-marco cross-encoder reranker, NLI contradiction model)
