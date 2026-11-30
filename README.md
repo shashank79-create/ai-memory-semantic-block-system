@@ -63,7 +63,7 @@ LoCoMo only checks whether answering turns are found. It doesn't check whether s
 
 Earlier experiments from this test, kept as negative results: picking topics by meaning (`EmbeddingTopicClassifier`) sorted topics slightly more accurately than keywords (78% vs 75%) but made classic search worse (67% vs 74% overall on the tuning set); and on LoCoMo, topic blocks gave no ranking gain.
 
-## ⏱️ Speed
+##  Speed
 `python benchmark.py` times one search over N memories (laptop CPU, excluding the ~15 ms to embed the question):
 
 | Memories | Brute-force numpy | `semantic_memory` (topic-block index) | `semantic_memory` on ChromaDB |
