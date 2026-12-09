@@ -136,6 +136,7 @@ python -m pytest test_semantic_memory.py
 python benchmark.py
 python eval/retrieval_eval.py
 python eval/locomo_benchmark.py   # downloads the LoCoMo dataset (2.8 MB) on first run
+python eval/locomo_answer_eval.py --fake   # answer-accuracy pipeline without an API key
 ```
 
 Every store test runs on three backends: an in-memory stand-in, the topic-block backend and real ChromaDB. More tests use the real MiniLM and NLI models to check search, duplicates and contradictions. Tests needing ChromaDB or the models are skipped when those aren't available.
