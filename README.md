@@ -130,7 +130,7 @@ A standalone memory module that replaces the notebook's keyword search with embe
 - **Context:** `MemorySession.build_context` fits long-term memories and recent messages into a token budget.
 
 ```bash
-pip install sentence-transformers tiktoken numpy google-genai   # add chromadb for ChromaBackend
+pip install -r requirements.txt       # add -r requirements-dev.txt for tests and ChromaDB
 python semantic_memory.py          # small demo
 python -m pytest test_semantic_memory.py
 python benchmark.py
