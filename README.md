@@ -107,7 +107,7 @@ Earlier experiments from this test, kept as negative results: picking topics by 
 - `semantic_memory.py` - the memory store the notebook uses
 - `test_semantic_memory.py` - tests for the memory store
 - `benchmark.py` - search timing at different memory counts
-- `eval/locomo_benchmark.py` - LoCoMo benchmark (downloads the dataset to `eval/data/`); results in `eval/results/`
+- `eval/locomo_benchmark.py` - LoCoMo benchmark (downloads the dataset to `eval/data/`); results in `eval/results/` (see `eval/README.md`)
 - `eval/retrieval_eval.py`, `eval/dataset.json`, `eval/test_set.json` - small hand-written test
 - `eval/locomo_answer_eval.py` - answer accuracy with Gemini on LoCoMo; `test_answer_eval.py` tests its scoring
 
