@@ -51,6 +51,16 @@ What this shows:
 - These are **retrieval** scores. Published LoCoMo results such as Mem0's measure whether an LLM's final *answer* is correct (judged by another LLM), so they are not directly comparable. Answer accuracy with Gemini has not been measured.
 - Confidence intervals resample questions; questions from the same conversation are related, so the true uncertainty is somewhat larger.
 
+##  Answer accuracy (does memory help Gemini answer?)
+The tables above measure whether the right turns are *found*. `eval/locomo_answer_eval.py` measures whether Gemini *answers* correctly, on a random sample of LoCoMo questions, three ways: no memory, the whole conversation in the prompt, and the 10 turns memory search finds. An LLM judge marks each answer correct or wrong against the reference (as in the Mem0 paper), and token F1 gives a second, LLM-free score. It also reports time per answer, including the Gemini call, and prompt size.
+
+```powershell
+$env:GEMINI_API_KEY = "your key"
+python eval/locomo_answer_eval.py --n 200
+```
+
+Every response is cached, so a run stopped by a quota resumes where it left off. `--fake` checks the pipeline without an API key. **Not run yet:** results will be added once it has been run with a real key.
+
 ##  Small hand-written test
 LoCoMo only checks whether answering turns are found. It doesn't check whether search returns *nothing* for questions unrelated to the user, or how much irrelevant material comes back. Two small hand-written sets in `eval/` measure that (36 and 29 memories, 47 and 38 questions, including unrelated ones like "Who wrote Hamlet?"). The gate's settings were chosen on the first set (`python eval/retrieval_eval.py --sweep-hybrid`); results on the second (held-out) set:
 
