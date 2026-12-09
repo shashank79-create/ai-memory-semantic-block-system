@@ -109,6 +109,7 @@ Earlier experiments from this test, kept as negative results: picking topics by 
 - `benchmark.py` - search timing at different memory counts
 - `eval/locomo_benchmark.py` - LoCoMo benchmark (downloads the dataset to `eval/data/`); results in `eval/results/`
 - `eval/retrieval_eval.py`, `eval/dataset.json`, `eval/test_set.json` - small hand-written test
+- `eval/locomo_answer_eval.py` - answer accuracy with Gemini on LoCoMo; `test_answer_eval.py` tests its scoring
 
 ##  How to Use
 1. Get a free Gemini API key from [aistudio.google.com](https://aistudio.google.com)
