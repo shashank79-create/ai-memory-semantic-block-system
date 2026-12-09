@@ -1,5 +1,7 @@
 # AI Memory Semantic Block System
 
+[![tests](https://github.com/shashank79-create/ai-memory-semantic-block-system/actions/workflows/tests.yml/badge.svg)](https://github.com/shashank79-create/ai-memory-semantic-block-system/actions/workflows/tests.yml)
+
 A long-term memory module for chat assistants, plus a Gemini notebook that uses it. It stores what a user tells the assistant, finds the memories relevant to each new message, and keeps them up to date (duplicates merged, old events expiring, contradicted facts replaced).
 
 This README reports what the measurements show, including where the original ideas did **not** work.
