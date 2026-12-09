@@ -97,7 +97,7 @@ Earlier experiments from this test, kept as negative results: picking topics by 
 
 ##  Built With
 - Python
-- Google Gemini AI
+- Google Gemini AI (`google-genai` SDK)
 - SentenceTransformers (BGE-small embeddings, ms-marco cross-encoder reranker, NLI contradiction model)
 - NumPy + SQLite (topic-block index); ChromaDB optional
 - Jupyter Notebook
