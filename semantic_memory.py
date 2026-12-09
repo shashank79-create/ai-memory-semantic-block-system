@@ -1,6 +1,6 @@
 """Local semantic memory store: hybrid search (BGE embeddings + BM25 + reranker) over topic-block indexes.
 
-Install: pip install sentence-transformers tiktoken numpy   (chromadb only for ChromaBackend)
+Install: pip install -r requirements.txt   (chromadb only for ChromaBackend)
 
 Notes:
 - The default BlockIndexBackend keeps one in-memory vector matrix per (user, topic)
