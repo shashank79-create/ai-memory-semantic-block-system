@@ -4,7 +4,7 @@
 
 A long-term memory module for chat assistants, plus a Gemini notebook that uses it. It stores what a user tells the assistant, finds the memories relevant to each new message, and keeps them up to date (duplicates merged, old events expiring, contradicted facts replaced).
 
-This README reports what the measurements show, including where the original ideas did **not** work.
+This is a learning project on conversational memory retrieval, not a new method: it reimplements well-known pieces and measures them honestly. This README reports what the measurements show, including where the original ideas did **not** work.
 
 ##  How search works
 1. **Candidates:** the 50 memories closest in meaning (BGE-small embeddings) and the 50 best keyword matches (BM25) are merged with reciprocal rank fusion.
