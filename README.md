@@ -6,6 +6,13 @@ A long-term memory module for chat assistants, plus a Gemini notebook that uses 
 
 This is a learning project on conversational memory retrieval, not a new method: it reimplements well-known pieces and measures them honestly. This README reports what the measurements show, including where the original ideas did **not** work.
 
+##  Related work
+- **RAG** (retrieval-augmented generation): fetch relevant text and put it in the prompt instead of the whole history. This project is RAG over a user's own conversation.
+- **MemGPT / Letta**: an LLM manages its own memory tiers, moving information between the prompt and external storage.
+- **Mem0**: extracts facts from conversations, stores them, and retrieves them; reports LoCoMo results with an LLM judge, which `eval/locomo_answer_eval.py` follows.
+- **ChatGPT memory**: saved facts about the user, added to new conversations.
+- **LoCoMo** (Maharana et al., ACL 2024): the long-conversation benchmark used here.
+
 ##  How search works
 1. **Candidates:** the 50 memories closest in meaning (BGE-small embeddings) and the 50 best keyword matches (BM25) are merged with reciprocal rank fusion.
 2. **Topic block:** memories filed under the question's topic (watches, food, travel, technology; picked by keywords) are added too.
