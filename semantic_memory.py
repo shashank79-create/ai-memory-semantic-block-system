@@ -1,4 +1,4 @@
-"""Local semantic memory store: SentenceTransformers embeddings in topic-block indexes.
+"""Local semantic memory store: hybrid search (BGE embeddings + BM25 + reranker) over topic-block indexes.
 
 Install: pip install sentence-transformers tiktoken numpy   (chromadb only for ChromaBackend)
 
